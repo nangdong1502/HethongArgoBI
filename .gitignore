@@ -1,0 +1,29 @@
+# Environment variables
+.env
+*.env
+
+# API Keys and sensitive files
+*key*.json
+vertex_key.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

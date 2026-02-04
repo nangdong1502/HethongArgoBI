@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./HTKDTM-main/FE/assets/css/style.css">
+    <link rel="stylesheet" href="./HTKDTM-main/FE/assets/css/reponsive.css">
+    <link rel="stylesheet" href="./HTKDTM-main/FE/assets/fonts/themify-icons/themify-icons.css">
+    <link rel="icon" href="./HTKDTM-main/FE/assets/img/map/favicon1.jpg">
+
+        
+    <title>AgroBI - Hệ Thống Kinh Doanh Thông Minh Nông Nghiệp</title>
+</head>
+<body>
+    <div id="main">
+        <div id="header">
+            <!--Begin nav-->
+            <ul id="nav">
+                <li><a href="#">Trang Chủ</a></li>
+                <li><a href="#band">Giới Thiệu</a></li>
+                <li><a href="#tour">Kế Hoạch Mùa Vụ</a></li>
+                <li><a href="#contact">Liên Hệ</a></li>
+                <li>
+                    <a href="#">
+                        Dịch Vụ
+                        <i class=" nav-arrow-down ti-angle-down"></i>
+                    </a>
+                    <ul class="subnav">
+                        <li><a href="#care-guide">Hướng dẫn chăm sóc</a></li>
+                        <li><a href="#dashboard">Trung tâm điều hành</a></li>
+                    </ul>
+                </li>
+            </ul>
+        <!--End nav-->
+
+        
+
+        <!-- Begin: search button -->
+        <div class="search-btn">
+            <i class="search-icon ti-search"></i>
+        </div>
+
+        <!-- <div id="mobile-menu" class="mobile-menu-btn">
+            <i class="menu-icon ti-menu"></i>
+        </div> -->
+
+            <!-- End: search button -->
+        </div>
+
+        <div id="slider">
+            <div class="text-conten">
+                <h2 class="text-heading">AgroBI Platform</h2>
+                <div class="text-description">Giải pháp AI & Tự động hóa cho quản lý nông nghiệp hiệu quả.</div>
+            </div>
+        </div>
+
+        <div id="content">
+            <!-- About Section -->
+            <div id="band" class="content-section">
+                <h2 class="section-heading">VỀ AGRABI</h2>
+                <p class="section-sub-heading">Công nghệ thông minh cho nông nghiệp</p>
+                <p class="about-text">AgroBI là nền tảng hệ thống kinh doanh thông minh được thiết kế đặc biệt cho lĩnh vực nông nghiệp. Chúng tôi tích hợp công nghệ AI (Trí tuệ nhân tạo), BI (Business Intelligence) và Tự động hóa dữ liệu để hỗ trợ nông dân và doanh nghiệp nông nghiệp trong quản lý mùa vụ, dự báo sản lượng, tối ưu hóa chi phí và ra quyết định kinh doanh. Hệ thống của chúng tôi cung cấp phân tích chuyên sâu về điều kiện đất, thời tiết, sâu bệnh và thị trường để giúp bạn tăng năng suất và lợi nhuận. Với giao diện thân thiện và các công cụ mạnh mẽ, AgroBI giúp hiện đại hóa hoạt động nông nghiệp của bạn, từ lập kế hoạch đến thu hoạch.</p>
+                
+                <div class="row members-list">
+                    <div class="col col-third text-center">
+                        <p class="member-name">Quản lý Mùa Vụ</p>
+                        <img src="./HTKDTM-main/FE/assets/img/agrabi/muavu.jpg" alt="Quản lý" class="member-img">
+                    </div>
+                    <div class="col col-third text-center">
+                        <p class="member-name">Phân Tích Dữ Liệu</p>
+                        <img src="./HTKDTM-main/FE/assets/img/agrabi/phantich.png" alt="Dữ liệu" class="member-img">
+                    </div>
+                    <div class="col col-third text-center">
+                        <p class="member-name">Dự Báo & Quyết Định</p>
+                        <img src="./HTKDTM-main/FE/assets/img/agrabi/dubao.jpg" alt="Dự báo" class="member-img">
+                    </div>
+                </div>
+            </div>
+
+         <div id="tour" class="tour-section">
+    <div class="content-section">
+        <h2 class="section-heading">KẾ HOẠCH MÙA VỤ</h2>
+        <p class="section-sub-heading">Lên kế hoạch sản xuất với AI và dữ liệu chính xác</p>
+
+        <!-- Tickets -->
+        <ul class="tickets-list">
+            <li>Quý I - Mùa Xuân <span class="quantity">Sẵn sàng</span></li>
+            <li>Quý II - Mùa Hạ <span class="quantity">Sẵn sàng</span></li>
+            <li>Quý III - Mùa Thu <span class="quantity">Đang thực hiện</span></li>
+            <li>Quý IV - Mùa Đông <span class="quantity">Chưa thực hiện</span></li>
+        </ul>
+
+        <!-- Place -->
+        <div class="row places-list">
+
+            <!-- 1. LÚA GẠO -->
+            <div class="col col-third">
+                <img src="./HTKDTM-main/FE/assets/img/place/luagao.jpg" alt="Lúa Gạo" class="place-img">
+                <div class="place-body">
+                    <h3 class="playheading" id="crop-1-name">Lúa Gạo</h3>
+                    <p class="place-time" id="crop-1-time">Mùa vụ:</p>
+                    <p class="place-desc" id="crop-1-desc">Đang tải dữ liệu...</p>
+                   <button class="btn s-full-width js-buy-ticket" data-season-id="1">
+    Xem Chi Tiết
+</button>
+                </div>
+            </div>
+
+            <!-- 2. RAU CỦ -->
+            <div class="col col-third">
+                <img src="./HTKDTM-main/FE/assets/img/place/raucuqua.jpg" alt="Rau Củ" class="place-img">
+                <div class="place-body">
+                    <h3 class="playheading" id="crop-2-name">Rau Củ Quả</h3>
+                    <p class="place-time" id="crop-2-time">Mùa vụ:</p>
+                    <p class="place-desc" id="crop-2-desc">Đang tải dữ liệu...</p>
+                    <button class="btn s-full-width js-buy-ticket" data-season-id="2">
+    Xem Chi Tiết
+</button>
+                </div>
+            </div>
+
+            <!-- 3. CÂY CÔNG NGHIỆP -->
+            <div class="col col-third">
+                <img src="./HTKDTM-main/FE/assets/img/place/caycongnghiep.jpg" alt="Cây Công Nghiệp" class="place-img">
+                <div class="place-body">
+                    <h3 class="playheading" id="crop-3-name">Cây Công Nghiệp</h3>
+                    <p class="place-time" id="crop-3-time">Mùa vụ:</p>
+                    <p class="place-desc" id="crop-3-desc">Đang tải dữ liệu...</p>
+                    <button class="btn s-full-width js-buy-ticket" data-season-id="3">
+    Xem Chi Tiết
+</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+            
+
+<!-- ================= HƯỚNG DẪN CHĂM SÓC ================= -->
+<div id="care-guide" class="content-section">
+
+    <h2 class="section-heading">HƯỚNG DẪN CHĂM SÓC CÂY TRỒNG</h2>
+    <p class="section-sub-heading">Khuyến nghị kỹ thuật theo từng loại cây</p>
+
+    <div class="row guide-grid">
+
+        <div class="col col-third">
+            <div class="guide-card">
+                <h3>🌾 Lúa</h3>
+                <ul>
+                    <li>Gieo sạ đúng thời vụ, tránh mưa lớn</li>
+                    <li>Tưới nước định kỳ, giữ mực nước 3–5cm</li>
+                    <li>Bón phân NPK 3 giai đoạn</li>
+                    <li>Phòng trừ sâu cuốn lá</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col col-third">
+            <div class="guide-card">
+                <h3>🥬 Rau màu</h3>
+                <ul>
+                    <li>Đất tơi xốp, thoát nước tốt</li>
+                    <li>Tưới sáng sớm hoặc chiều mát</li>
+                    <li>Bón phân hữu cơ, hạn chế hóa học</li>
+                    <li>Phòng sâu ăn lá, nấm bệnh</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col col-third">
+            <div class="guide-card">
+                <h3>🌳 Cây công nghiệp</h3>
+                <ul>
+                    <li>Chọn giống phù hợp khí hậu</li>
+                    <li>Tỉa cành, tạo tán định kỳ</li>
+                    <li>Bón phân theo chu kỳ sinh trưởng</li>
+                    <li>Kiểm soát sâu bệnh tổng hợp</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+                   <!-- ================= NHẬN DIỆN CÔN TRÙNG TỪ ẢNH ================= -->
+            <div id="pest-image-identification" class="content-section">
+                <h2 class="section-heading">NHẬN DIỆN CÔN TRÙNG TỪ ẢNH</h2>
+                <p class="section-sub-heading">Upload ảnh côn trùng để AI phân tích có lợi hay có hại</p>
+
+                <div class="row">
+                    <div class="col col-half">
+                        <div class="upload-card">
+                            <h3>📸 Upload Ảnh</h3>
+                            <div class="upload-area" id="uploadArea">
+                                <input type="file" id="pestImageInput" accept="image/*" style="display: none;">
+                                <div class="upload-placeholder" onclick="document.getElementById('pestImageInput').click()">
+                                    <i class="ti-upload" style="font-size: 48px; color: #4CAF50;"></i>
+                                    <p>Click để chọn ảnh hoặc kéo thả ảnh vào đây</p>
+                                    <p style="font-size: 12px; color: #999;">Hỗ trợ: JPG, PNG, WebP</p>
+                                </div>
+                                <img id="previewImage" style="display: none; max-width: 100%; max-height: 300px; margin-top: 10px; border-radius: 8px;">
+                            </div>
+                            <div style="margin-top: 15px;">
+                                <input type="text" id="pestLocation" placeholder="Vị trí (tùy chọn)" class="form-control" style="margin-bottom: 10px;">
+                                <button class="btn" onclick="analyzePestImage()" id="analyzeBtn" disabled>🔍 Phân Tích Ảnh</button>
+                                <button class="btn" onclick="resetImageUpload()" style="background: #999; margin-left: 10px;">🔄 Reset</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col col-half">
+                        <div class="result-card" id="pestResultCard" style="display: none;">
+                            <h3>📊 Kết Quả Phân Tích</h3>
+                            <div id="pestResultContent">
+                                <!-- Kết quả sẽ hiển thị ở đây -->
+                            </div>
+                        </div>
+                        <div class="result-card" id="pestLoadingCard" style="display: none;">
+                            <h3>⏳ Đang phân tích...</h3>
+                            <p>AI đang xử lý ảnh của bạn, vui lòng đợi...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-section">
+
+                <div id="dashboard" class="inner">
+
+                    <h2 class="section-heading">TRUNG TÂM ĐIỀU HÀNH NÔNG NGHIỆP</h2>
+                    <p class="section-sub-heading">Giám sát mùa vụ • Dự báo thời tiết • Phân tích năng suất</p>
+
+                    <div class="row dashboard-grid">
+
+                        <div class="col col-third">
+                            <div class="dashboard-card" id="weatherCard">
+                                <h3>🌦️ Thời Tiết</h3>
+                                <p id="weatherLocation">Đang tải...</p>
+                                <p id="weatherTemp">Nhiệt độ: --</p>
+                                <p id="weatherHumidity">Độ ẩm: --</p>
+                                <p id="weatherPrecip">Lượng mưa: --</p>
+                                <p id="weatherWarning">Cảnh báo: --</p>
+                                <button class="btn" onclick="loadWeather()">Cập nhật</button>
+                            </div>
+                        </div>
+
+                        <div class="col col-third">
+                            <div class="dashboard-card" id="cropCard">
+                                <h3>🌱 Mùa Vụ</h3>
+                                <p id="cropName">Đang tải...</p>
+                                <p id="cropStage">Giai đoạn: --</p>
+                                <p id="cropArea">Diện tích: --</p>
+                                <p id="cropHarvest">Thu hoạch dự kiến: --</p>
+                                <button class="btn" onclick="loadCrops()">Cập nhật</button>
+                            </div>
+                        </div>
+
+                        <div class="col col-third">
+                            <div class="dashboard-card">
+                                <h3>🧑‍🌾 Công việc hôm nay</h3>
+                                <ul class="task-list">
+                                    <p>Kiểm tra sâu bệnh</p>
+                                    <p>Tưới tiêu khu A</p>
+                                    <p>Bón phân lúa</p>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="dashboard-analytics">
+                        <h3>Thống kê & Phân tích</h3>
+                        <div id="shiCard" style="background: white; padding: 20px; border-radius: 8px; margin-bottom: 15px;">
+                            <h4>📊 Chỉ số SHI (Season Health Index)</h4>
+                            <p id="shiScore" style="font-size: 24px; font-weight: bold; color: #4CAF50;">--</p>
+                            <p id="shiStatus">Đang tính toán...</p>
+                            <div id="shiDetails" style="margin-top: 10px; font-size: 12px; color: #666;">
+                                <p>Điểm thời tiết: <span id="weatherScoreDetail">--</span></p>
+                                <p>Điểm chăm sóc: <span id="careScoreDetail">--</span></p>
+                                <p>Điểm giai đoạn: <span id="growthScoreDetail">--</span></p>
+                            </div>
+                            <button class="btn" onclick="loadSHI()" style="margin-top: 10px;">Tính SHI</button>
+                        </div>
+                        <div id="warningsCard" style="background: #fff3cd; padding: 15px; border-radius: 8px; border-left: 4px solid #ffc107; display: none;">
+                            <h4>⚠️ Cảnh Báo</h4>
+                            <div id="warningsList"></div>
+                        </div>
+                        <div style="margin-top: 15px;">
+                            <p>Năng suất: 6.5 tấn/ha</p>
+                            <p>Chi phí: 32 triệu VND</p>
+                            <p>Lợi nhuận: 45 triệu VND</p>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-map-section mt-16">
+                        <h3>BẢN ĐỒ DỰ BÁO THỜI TIẾT THEO KHU VỰC</h3>
+                        <div class="row">
+                            <div class="col col-half">
+                                <div class="map-box">
+                                    <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=105.7,20.9,105.9,21.1&layer=mapnik" loading="lazy">
+                </iframe>
+                                </div>
+                            </div>
+
+                            <div class="col col-half">
+                                <div class="forecast-box">
+                                    <h4>🌦️ Dự báo Hà Nội (7 ngày)</h4>
+                                    <ul class="forecast-list" id="forecastList">
+                                        <li>Đang tải dự báo...</li>
+                                    </ul>
+                                    <button class="btn" onclick="loadForecast()">Cập nhật dự báo</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+   
+
+    </div>
+
+</div>
+
+
+            <!--Begin Contact Section -->
+            <div id="contact" class="content-section">
+                <h2 class="section-heading">LIÊN HỆ</h2>
+                <p class="section-sub-heading">Hãy liên hệ với chúng tôi để tìm hiểu thêm!</p>
+            
+                <div class="row contact-content">
+                    <div class="col col-half contact-info">
+                        <p><i class="ti-location-pin"></i>Hà Nội, Việt Nam</p>
+                        <p><i class="ti-mobile"></i>Điện thoại: 0866816201</p>
+                        <p><i class="ti-email"></i>Email: NguyenNgocHoan@gmail.com</p>
+                    </div>
+                    <form action="">
+                        <div class="col col-half contact-form">
+                            <div class="row">
+                                    <div class="col col-half">
+                                        <input type="text" name="" required placeholder="Tên của bạn" id="" class="form-control">
+                                    </div>
+                                     <div class="col col-half">
+                                        <input type="email" name="" required placeholder="Email" id="" class="form-control">
+                                    </div>
+                            </div>
+                                <div class="row mt-8">
+                                     <div class="col col-full">
+                                        <input type="text" name="" required placeholder="Lời nhắn" id="" class="form-control">
+                                    </div>
+                                </div>
+                            <input class="btn pull-right mt-16" type="submit" value="GỬI">
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- End Contact -->
+            <div class="map-section">
+                <img src="./HTKDTM-main/FE/assets/img/map/map1.jpg" alt="Map">
+            </div>
+        </div>
+    </div>
+
+        <div id="footer">
+            <div class="socials-list">
+                <a href="#"><i class="ti-facebook"></i></a>
+                <a href="#"><i class="ti-instagram"></i></a>
+                <a href="#"><i class="ti-youtube"></i></a>
+                <a href="#"><i class="ti-pinterest"></i></a>
+                <a href="#"><i class="ti-twitter"></i></a>
+                <a href="#"><i class="ti-linkedin"></i></a>
+            </div>
+            <p class="copyright">Copyright &copy; 2025 AgroBI - Hệ thống Kinh Doanh Thông Minh Nông Nghiệp</p>
+        </div>
+    </div>
+
+
+<!-- ===== MODAL HIỂN THỊ CHI TIẾT WP1 ===== -->
+<div class="modal js-modal">
+    <div class="modal-container js-modal-container">
+
+        <div class="modal-close js-modal-close">
+            <div class="ti-close"></div>
+        </div>
+
+        <header class="modal-header">
+           
+            CHI TIẾT MÙA VỤ
+        </header>
+
+<div class="modal-body">
+
+    <p><b>ID mùa vụ:</b> <span id="modal-title"></span></p>
+
+    <p><b>Cây trồng:</b> <span id="modal-crop">---</span></p>
+
+    <p><b>Thời gian:</b>
+        <span id="modal-time">---</span>
+    </p>
+
+    <p><b>Giai đoạn:</b>
+        <span id="modal-growth">---</span>
+    </p>
+
+    <p><b>Tuổi cây:</b>
+        <span id="modal-age">---</span>
+    </p>
+
+    <!-- <p><b>Diện tích:</b> --- ha</p> -->
+
+    <hr>
+
+
+
+</div>
+
+
+        <footer class="modal-footer">
+            <p class="modal-help">Dữ liệu lấy từ <b>SQL Server – WP1</b></p>
+        </footer>
+
+    </div>
+</div>
+
+
+
+<script>
+const modal = document.querySelector('.js-modal');
+const modalContainer = document.querySelector('.js-modal-container');
+const modalClose = document.querySelector('.js-modal-close');
+const buyBtns = document.querySelectorAll('.js-buy-ticket');
+
+let seasonsData = []; // 🔴 RẤT QUAN TRỌNG
+
+// 1️⃣ LOAD DATA WP1 KHI MỞ TRANG
+fetch('http://127.0.0.1:8001/wp1/seasons')
+    .then(res => res.json())
+    .then(data => {
+        seasonsData = data;
+
+        // đổ dữ liệu ra 3 card (ngoài màn hình)
+        data.forEach(season => {
+            const id = season.season_id;
+
+            const timeEl = document.getElementById(`crop-${id}-time`);
+            const descEl = document.getElementById(`crop-${id}-desc`);
+
+            if (timeEl) {
+                timeEl.innerText =
+                    `Mùa vụ: ${season.start_date} → ${season.end_date}`;
+            }
+
+            if (descEl) {
+                descEl.innerText =
+                    `Giai đoạn: ${season.growth_stage}`;
+            }
+        });
+    })
+    .catch(err => {
+        console.error('Lỗi kết nối API WP1', err);
+    });
+
+// 2️⃣ CLICK → HIỂN THỊ CHI TIẾT
+function showBuyTickets(event) {
+    const seasonId = event.target.dataset.seasonId;
+    const season = seasonsData.find(s => s.season_id == seasonId);
+
+    if (!season) {
+        alert('Không tìm thấy dữ liệu mùa vụ');
+        return;
+    }
+
+    modal.classList.add('open');
+
+    document.getElementById('modal-title').innerText =
+        `Mùa vụ #${season.season_id}`;
+
+    document.getElementById('modal-crop').innerText =
+        season.crop_type || '---';
+
+    document.getElementById('modal-time').innerText =
+        `${season.start_date} → ${season.end_date}`;
+
+    document.getElementById('modal-growth').innerText =
+        season.growth_stage;
+
+    document.getElementById('modal-age').innerText =
+        `${season.plant_age} năm`;
+}
+
+// 3️⃣ GÁN SỰ KIỆN
+buyBtns.forEach(btn => {
+    btn.addEventListener('click', showBuyTickets);
+});
+
+// 4️⃣ ĐÓNG MODAL
+function hideBuyTickets() {
+    modal.classList.remove('open');
+}
+
+modalClose.addEventListener('click', hideBuyTickets);
+modal.addEventListener('click', hideBuyTickets);
+
+modalContainer.addEventListener('click', function (event) {
+    event.stopPropagation();
+});
+</script>
+
+
+
+
+
+
+
+
+    <!-- ================= PLANT AI CHAT - VERTEX AI ================= -->
+<style>
+#plant-ai-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #4CAF50, #2E7D32);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(76, 175, 80, 0.4);
+    transition: all 0.3s ease;
+    z-index: 9999;
+    animation: pulse 2s infinite;
+}
+#plant-ai-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 25px rgba(76, 175, 80, 0.6);
+}
+@keyframes pulse {
+    0%, 100% { box-shadow: 0 4px 20px rgba(76, 175, 80, 0.4); }
+    50% { box-shadow: 0 4px 30px rgba(76, 175, 80, 0.7); }
+}
+#plant-ai-chat {
+    display: none;
+    flex-direction: column;
+    position: fixed;
+    bottom: 100px;
+    right: 30px;
+    width: 380px;
+    height: 520px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    z-index: 9999;
+    overflow: hidden;
+    animation: slideUp 0.3s ease;
+}
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.plant-header {
+    background: linear-gradient(135deg, #4CAF50, #2E7D32);
+    color: white;
+    padding: 16px 20px;
+    font-weight: bold;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.plant-header::before {
+    content: '🌱';
+    font-size: 22px;
+}
+.vertex-badge {
+    background: rgba(255,255,255,0.2);
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    margin-left: auto;
+}
+.plant-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+    background: #f5f7f5;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.plant-msg {
+    max-width: 85%;
+    padding: 12px 16px;
+    border-radius: 16px;
+    line-height: 1.5;
+    font-size: 14px;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+}
+.plant-msg.ai {
+    background: white;
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.plant-msg.user {
+    background: linear-gradient(135deg, #4CAF50, #66BB6A);
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+}
+.plant-footer {
+    display: flex;
+    padding: 12px;
+    gap: 10px;
+    background: white;
+    border-top: 1px solid #e0e0e0;
+}
+.plant-footer input {
+    flex: 1;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 25px;
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+.plant-footer input:focus {
+    border-color: #4CAF50;
+}
+.plant-footer button {
+    background: linear-gradient(135deg, #4CAF50, #2E7D32);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+.plant-footer button:hover {
+    transform: scale(1.05);
+}
+.plant-footer button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+.typing-indicator {
+    display: flex;
+    gap: 4px;
+    padding: 8px 0;
+}
+.typing-indicator span {
+    width: 8px;
+    height: 8px;
+    background: #4CAF50;
+    border-radius: 50%;
+    animation: bounce 1.4s infinite ease-in-out;
+}
+.typing-indicator span:nth-child(1) { animation-delay: 0s; }
+.typing-indicator span:nth-child(2) { animation-delay: 0.2s; }
+.typing-indicator span:nth-child(3) { animation-delay: 0.4s; }
+@keyframes bounce {
+    0%, 80%, 100% { transform: scale(0); }
+    40% { transform: scale(1); }
+}
+.quick-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 8px 12px;
+    background: #f9f9f9;
+    border-top: 1px solid #e0e0e0;
+}
+.quick-btn {
+    background: #e8f5e9;
+    border: 1px solid #c8e6c9;
+    padding: 6px 12px;
+    border-radius: 16px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.quick-btn:hover {
+    background: #4CAF50;
+    color: white;
+    border-color: #4CAF50;
+}
+</style>
+
+<div id="plant-ai-btn">🤖</div>
+
+<div id="plant-ai-chat">
+    <div class="plant-header">
+        AgroBI Assistant
+        <span class="vertex-badge">Powered by Vertex AI</span>
+    </div>
+    <div class="plant-body" id="plantMessages">
+        <div class="plant-msg ai">👋 Xin chào! Tôi là trợ lý AI của AgroBI.
+
+Tôi có thể giúp bạn về:
+🌾 Kỹ thuật trồng trọt
+🐛 Phòng trừ sâu bệnh
+🌦️ Dự báo thời tiết
+💧 Tưới tiêu & bón phân
+📊 Phân tích năng suất
+
+Hãy đặt câu hỏi!</div>
+    </div>
+    <div class="quick-actions">
+        <button class="quick-btn" onclick="askQuickQuestion('Cách phòng trừ sâu bệnh cho lúa?')">🐛 Sâu bệnh lúa</button>
+        <button class="quick-btn" onclick="askQuickQuestion('Lịch bón phân cho rau màu?')">🥬 Bón phân rau</button>
+        <button class="quick-btn" onclick="askQuickQuestion('Thời tiết hôm nay có ảnh hưởng gì đến cây trồng?')">🌦️ Thời tiết</button>
+    </div>
+    <div class="plant-footer">
+        <input id="plantInput" type="text" placeholder="Nhập câu hỏi về nông nghiệp..." onkeypress="if(event.key==='Enter') sendPlantMessage()">
+        <button id="sendBtn" onclick="sendPlantMessage()">Gửi</button>
+    </div>
+</div>
+
+<script>
+const aiBtn = document.getElementById("plant-ai-btn");
+const aiChat = document.getElementById("plant-ai-chat");
+const sendBtn = document.getElementById("sendBtn");
+let isProcessing = false;
+
+aiBtn.onclick = () => {
+    aiChat.style.display = aiChat.style.display === "flex" ? "none" : "flex";
+};
+
+function askQuickQuestion(question) {
+    document.getElementById("plantInput").value = question;
+    sendPlantMessage();
+}
+
+async function sendPlantMessage(){
+    if (isProcessing) return;
+    
+    const input = document.getElementById("plantInput");
+    const msgBox = document.getElementById("plantMessages");
+    const text = input.value.trim();
+    if(!text) return;
+
+    isProcessing = true;
+    sendBtn.disabled = true;
+    sendBtn.innerText = "...";
+
+    // Hiển thị tin nhắn người dùng
+    const userMsg = document.createElement("div");
+    userMsg.className = "plant-msg user";
+    userMsg.innerText = text;
+    msgBox.appendChild(userMsg);
+    input.value = "";
+
+    // Hiển thị typing indicator
+    const loading = document.createElement("div");
+    loading.className = "plant-msg ai";
+    loading.innerHTML = '<div class="typing-indicator"><span></span><span></span><span></span></div>';
+    msgBox.appendChild(loading);
+    msgBox.scrollTop = msgBox.scrollHeight;
+
+    try{
+        const res = await fetch("http://localhost:8000/plant-ai", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({ question: text })
+        });
+
+        const data = await res.json();
+        loading.innerHTML = data.reply || "Đã có lỗi xảy ra.";
+    }catch(err){
+        loading.innerHTML = "❌ Không kết nối được tới Vertex AI. Hãy đảm bảo server đang chạy tại localhost:8000";
+    }
+    
+    msgBox.scrollTop = msgBox.scrollHeight;
+    isProcessing = false;
+    sendBtn.disabled = false;
+    sendBtn.innerText = "Gửi";
+}
+</script>
+
+
+
+</body>
+</html>
